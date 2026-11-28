@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460">
+  <defs>
+    <style>
+      .bg { fill: #f8f7f4; }
+      .panel { fill: #ffffff; stroke: #d8d4ca; stroke-width: 1.5; }
+      .t-title { font-family: 'Pretendard Variable', 'IBM Plex Sans KR', sans-serif; font-size: 18px; font-weight: 700; fill: #171717; }
+      .t-sub { font-family: 'IBM Plex Mono', monospace; font-size: 11px; fill: #57534e; letter-spacing: 1.1px; }
+      .t-h { font-family: 'Pretendard Variable', 'IBM Plex Sans KR', sans-serif; font-size: 14px; font-weight: 700; fill: #171717; }
+      .t-b { font-family: 'Pretendard Variable', 'IBM Plex Sans KR', sans-serif; font-size: 12px; fill: #44403c; }
+      .t-v { font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 700; fill: #171717; }
+      .t-m { font-family: 'IBM Plex Mono', monospace; font-size: 11px; fill: #1f514c; font-weight: 700; }
+      .grid { stroke: #ebe7de; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="880" height="460" />
+  <text x="32" y="34" class="t-sub">FDA NOVEMBER 2026 APPROVALS · PHASE III EFFICACY COMPARISON</text>
+  <text x="32" y="60" class="t-title">11월 넷째 주 FDA 정식 승인 2건 — 에키트나(PEAK 3상) &amp; 웰젬다(FORTIFY 3상)</text>
+
+  <!-- Left Panel: PEAK trial (Ekitna / bezuclastinib) -->
+  <rect x="28" y="84" width="406" height="332" rx="12" class="panel" />
+  <text x="48" y="110" class="t-m">1. 에키트나(bezuclastinib) + 수니티닙 · GIST (11.24 승인)</text>
+  <text x="48" y="130" class="t-h">PEAK 3상 (NCT05208047, N=413) · 20년 만의 2차 치료 진전</text>
+
+  <!-- mPFS bars: scale 16px per month from x=58 -->
+  <text x="58" y="162" class="t-b" font-weight="700">중앙 무진행 생존기간 (mPFS, 개월) · HR = 0.50 (p &lt; 0.0001)</text>
+  <text x="58" y="182" class="t-b">수니티닙 단독군</text>
+  <rect x="58" y="190" width="147.2" height="20" rx="4" fill="#78716c" />
+  <text x="214" y="205" class="t-v">9.2개월</text>
+
+  <text x="58" y="228" class="t-b" font-weight="700">에키트나 + 수니티닙 병용군</text>
+  <rect x="58" y="236" width="264" height="22" rx="4" fill="#1f514c" />
+  <text x="330" y="252" class="t-v" fill="#1f514c">16.5개월</text>
+
+  <!-- ORR bars: scale 4.4px per % from x=58 -->
+  <text x="58" y="290" class="t-b" font-weight="700">객관적 반응률 (ORR, %) · p &lt; 0.0001</text>
+  <text x="58" y="310" class="t-b">수니티닙 단독군</text>
+  <rect x="58" y="318" width="114.4" height="20" rx="4" fill="#78716c" />
+  <text x="180" y="333" class="t-v">26%</text>
+
+  <text x="58" y="356" class="t-b" font-weight="700">에키트나 + 수니티닙 병용군</text>
+  <rect x="58" y="364" width="202.4" height="22" rx="4" fill="#2c4257" />
+  <text x="268" y="380" class="t-v" fill="#2c4257">46%</text>
+
+  <!-- Right Panel: FORTIFY trial (Welgemda / ribitol) -->
+  <rect x="450" y="84" width="402" height="332" rx="12" class="panel" />
+  <text x="470" y="110" class="t-m">2. 웰젬다(ribitol) · 지대형 근이영양증 2I/R9 (11.23 승인)</text>
+  <text x="470" y="130" class="t-h">FORTIFY 3상 (NCT05775848, N=112) · 계열 최초 정식 승인</text>
+
+  <rect x="470" y="150" width="362" height="62" rx="8" fill="#ebf2f0" stroke="#9ec4bd" />
+  <text x="484" y="172" class="t-m">3개월·12개월 바이오마커 (기저 대비)</text>
+  <text x="484" y="192" class="t-b">당화 α-디스트로글리칸(αDG): 1.8배 상승 (p &lt; 0.001)</text>
+  <text x="484" y="206" class="t-b">혈청 근손상 지표 크레아틴 키나아제(CK): 평균 82% 감소</text>
+
+  <rect x="470" y="226" width="362" height="68" rx="8" fill="#f8f7f4" stroke="#d8d4ca" />
+  <text x="484" y="248" class="t-m">12개월 차 보행 속도 (100m 보행 시험, 100MTT)</text>
+  <text x="484" y="268" class="t-v" fill="#1f514c">위약군 대비 +0.27 m/s 개선 (통계적 유의)</text>
+  <text x="484" y="284" class="t-b">운동 기능 점수(NSAD)도 위약군 하락 대비 명목적 개선</text>
+
+  <rect x="470" y="308" width="362" height="86" rx="8" fill="#f8f7f4" stroke="#d8d4ca" />
+  <text x="484" y="330" class="t-m">12개월 차 호흡 기능 (예측 노력성 폐활량 FVC%)</text>
+  <text x="484" y="350" class="t-v" fill="#2c4257">위약군 대비 +4.89%p 우위 (p = 0.007)</text>
+  <text x="484" y="370" class="t-b">30 kg 이상 소아·성인 LGMD2I/R9 환자 정식 적응증 획득</text>
+  <text x="484" y="386" class="t-b">이마티닙 이후 정체된 GIST·무약 희귀근병 동시 돌파</text>
+
+  <text x="32" y="440" class="t-sub">도표는 Cogent Biosciences PEAK(11.24 FDA 승인) 및 BridgeBio FORTIFY(11.23 FDA 승인) 3상 공개 결과로 작성했다.</text>
+</svg>

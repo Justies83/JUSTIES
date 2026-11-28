@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460">
+  <defs>
+    <style>
+      .bg { fill: #f8f7f4; }
+      .panel { fill: #ffffff; stroke: #d8d4ca; stroke-width: 1.5; }
+      .panel-teal { fill: #ebf2f0; stroke: #1f514c; stroke-width: 1.5; }
+      .panel-warn { fill: #fdf6ee; stroke: #d99b52; stroke-width: 1.5; }
+      .t-title { font-family: 'Pretendard Variable', 'IBM Plex Sans KR', sans-serif; font-size: 18px; font-weight: 700; fill: #171717; }
+      .t-sub { font-family: 'IBM Plex Mono', monospace; font-size: 11px; fill: #57534e; letter-spacing: 1.1px; }
+      .t-h { font-family: 'Pretendard Variable', 'IBM Plex Sans KR', sans-serif; font-size: 14px; font-weight: 700; fill: #171717; }
+      .t-b { font-family: 'Pretendard Variable', 'IBM Plex Sans KR', sans-serif; font-size: 12px; fill: #44403c; }
+      .t-m { font-family: 'IBM Plex Mono', monospace; font-size: 12px; fill: #1f514c; font-weight: 700; }
+      .t-w { font-family: 'IBM Plex Mono', monospace; font-size: 12px; fill: #b45309; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="880" height="460" />
+  <text x="32" y="34" class="t-sub">KOREA MACRO VS US TRADE POLICY · NOV 2026 SNAPSHOT</text>
+  <text x="32" y="60" class="t-title">수출 1조 달러·금리 3.25% 긴축과 미 USTR 301조 과잉생산 압박의 교차</text>
+
+  <!-- Left Card: Domestic Macro -->
+  <rect x="28" y="84" width="404" height="332" rx="12" class="panel-teal" />
+  <text x="48" y="112" class="t-m">1. 국내 거시 지표 — 반도체 호황 기반 과열 경계</text>
+  <text x="48" y="136" class="t-h">수출 사상 첫 1조 달러 &amp; 한은 금리 3.25% 인상</text>
+
+  <rect x="48" y="154" width="364" height="66" rx="8" fill="#ffffff" stroke="#9ec4bd" />
+  <text x="62" y="176" class="t-m">연간 누적 수출 1조 달러 돌파 (2026.11.19)</text>
+  <text x="62" y="196" class="t-b">• 사상 첫 1조 달러 달성 · 메모리 단가 급등 주도</text>
+  <text x="62" y="212" class="t-b">• 비반도체 품목 다변화·지속가능성 과제 동시 부각</text>
+
+  <rect x="48" y="232" width="364" height="82" rx="8" fill="#ffffff" stroke="#9ec4bd" />
+  <text x="62" y="254" class="t-m">한은 금통위 기준금리 인상 (2026.11.26)</text>
+  <text x="62" y="274" class="t-b">• 연 3.00% → 3.25% (+0.25%p · 2년 만에 최고)</text>
+  <text x="62" y="292" class="t-b">• 성장률 전망: 2026년 3.9% / 2027년 4.1%(+1.2%p↑)</text>
+  <text x="62" y="308" class="t-b">• 경기 확장·물가 압력·Fed 긴축 경계 선제 대응</text>
+
+  <rect x="48" y="326" width="364" height="72" rx="8" fill="#ffffff" stroke="#9ec4bd" />
+  <text x="62" y="348" class="t-m">환율 전망 (주요 은행 2027년 컨센서스)</text>
+  <text x="62" y="368" class="t-b">• 내년 연평균 1,320원 · '상고하저' 흐름 예상</text>
+  <text x="62" y="386" class="t-b">• 하반기 반도체 달러 네고·경상흑자 수급이 하방 압력</text>
+
+  <!-- Right Card: US USTR Section 301 -->
+  <rect x="448" y="84" width="404" height="332" rx="12" class="panel-warn" />
+  <text x="468" y="112" class="t-w">2. 대외 통상 리스크 — 미 USTR 무역법 301조 (11.25)</text>
+  <text x="468" y="136" class="t-h">한국 정부의 반도체 클러스터 지원까지 '과잉생산' 지목</text>
+
+  <rect x="468" y="154" width="364" height="94" rx="8" fill="#ffffff" stroke="#e5c7a3" />
+  <text x="482" y="176" class="t-w">보고서가 직접 겨냥한 한국 산업정책 항목</text>
+  <text x="482" y="196" class="t-b">• 호남 반도체 클러스터 조성(약 800조 투자 구상·</text>
+  <text x="482" y="212" class="t-b">  15년간 30조 지원·전력·용수 인프라 확충 계획)</text>
+  <text x="482" y="232" class="t-b">• 전기차·수소차 육성 · 15조 정책금융 · 석유화학 지원</text>
+
+  <rect x="468" y="260" width="364" height="70" rx="8" fill="#ffffff" stroke="#e5c7a3" />
+  <text x="482" y="282" class="t-w">제안된 관세 범위 및 대미 투자 협상 레버리지</text>
+  <text x="482" y="302" class="t-b">• 기본 합산 최대 15% 관세 제안 + 이행 미흡 시</text>
+  <text x="482" y="318" class="t-b">  최대 25% 인상 카드 병기 (삼성·SK 대미 투자 압박)</text>
+
+  <rect x="468" y="342" width="364" height="56" rx="8" fill="#ffffff" stroke="#d97706" />
+  <text x="482" y="364" class="t-w">향후 절차 일정 (확정 전 의견 수렴 단계)</text>
+  <text x="482" y="384" class="t-b">2027.01.05 서면 의견 마감 → 2027.01.25 공청회</text>
+
+  <text x="32" y="440" class="t-sub">도표는 한국은행 금통위(11.26), 연간 수출 집계(11.19), USTR 301조 보고서(11.25) 공개 수치를 바탕으로 작성했다.</text>
+</svg>
