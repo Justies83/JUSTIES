@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="2026년 11월 29일 한국은행 발표 반도체 초과 부가가치 576조 원의 1차 분배, 최종 귀속 및 소비 파급경로 요약 차트">
+  <defs>
+    <style>
+      .bg { fill: #f8f7f4; }
+      .card { fill: #ffffff; stroke: #dfd9ce; stroke-width: 1.2; rx: 12; }
+      .badge { fill: #eef3f1; stroke: #c6d6d1; stroke-width: 1; rx: 6; }
+      .title { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 20px; font-weight: 700; fill: #1f2421; }
+      .subtitle { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 13px; fill: #5f635b; }
+      .sec-title { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 15px; font-weight: 700; fill: #1f514c; }
+      .label { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 13px; font-weight: 600; fill: #262b27; }
+      .small { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 11.5px; fill: #5f635b; }
+      .mono { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 12px; font-weight: 600; fill: #1f2421; }
+      .mono-white { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: #ffffff; }
+      .cap { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 11px; fill: #696d64; }
+    </style>
+  </defs>
+
+  <rect width="900" height="520" class="bg"/>
+
+  <!-- Header -->
+  <rect x="36" y="24" width="144" height="24" class="badge"/>
+  <text x="108" y="40" text-anchor="middle" class="mono" style="fill:#1f514c;font-size:11px;">BOK ISSUE NOTE</text>
+  <text x="192" y="41" class="subtitle">2026년 11월 29일 발표 · 비금융법인 반도체 초과 부가가치 분배 구조</text>
+  <text x="36" y="74" class="title">반도체 초과 부가가치 576조 원의 행방 — 기업 저축과 가계 체감의 시차</text>
+
+  <!-- Left Card: 1차 분배 & 최종 귀속 -->
+  <rect x="36" y="96" width="408" height="328" class="card"/>
+  <text x="56" y="126" class="sec-title">1. 초과 부가가치 576조 원 분배 단계</text>
+  <text x="56" y="146" class="small">올해 전체 기업 부가가치의 약 1/4 수준 (최근 10년 추세 상회분)</text>
+
+  <!-- 1차 분배 -->
+  <text x="56" y="180" class="label">1차 소득 분배 (생산 단계)</text>
+  <rect x="56" y="192" width="330" height="28" fill="#1f514c" rx="4"/>
+  <text x="221" y="210" text-anchor="middle" class="mono-white">총영업잉여 520조 (약 90%)</text>
+  <rect x="388" y="192" width="36" height="28" fill="#b85c38" rx="4"/>
+  <text x="424" y="236" text-anchor="end" class="small">피용자보수(임금) 55조 (약 10%)</text>
+
+  <line x1="56" y1="256" x2="424" y2="256" stroke="#ece8df" stroke-width="1"/>
+
+  <!-- 최종 귀속 Bars -->
+  <text x="56" y="282" class="label">세금·배당 이후 최종 귀속 주체별 몫</text>
+
+  <text x="56" y="310" class="label">기업</text>
+  <rect x="116" y="295" width="210" height="22" fill="#1f514c" rx="4"/>
+  <text x="334" y="311" class="mono">328조 (57%)</text>
+
+  <text x="56" y="346" class="label">정부</text>
+  <rect x="116" y="331" width="114" height="22" fill="#2c4257" rx="4"/>
+  <text x="238" y="347" class="mono">177조 (31%)</text>
+
+  <text x="56" y="382" class="label">가계</text>
+  <rect x="116" y="367" width="26" height="22" fill="#b85c38" rx="4"/>
+  <text x="150" y="383" class="mono" style="fill:#b85c38;">41조 (7%)</text>
+
+  <text x="56" y="408" class="small">나머지 약 5%(30조 원 내외)는 국외 순지급·기타 항목으로 이동</text>
+
+  <!-- Right Card: 기업 328조 분해 & 한계소비성향 -->
+  <rect x="460" y="96" width="404" height="328" class="card"/>
+  <text x="480" y="126" class="sec-title">2. 왜 가계 체감 경기는 더딜까</text>
+  <text x="480" y="146" class="small">대부분이 기업 현금성 저축으로 머물고 성과급 소비성향도 낮음</text>
+
+  <!-- 기업 328조 -->
+  <text x="480" y="180" class="label">기업 최종 귀속 328조 원의 운용</text>
+  <rect x="480" y="192" width="69" height="28" fill="#2c4257" rx="4"/>
+  <text x="514" y="210" text-anchor="middle" class="mono-white" style="font-size:10.5px;">62조</text>
+  <rect x="551" y="192" width="293" height="28" fill="#4f7c76" rx="4"/>
+  <text x="697" y="210" text-anchor="middle" class="mono-white">현금·예금 등 순금융투자 266조 (81%)</text>
+  <text x="480" y="236" class="small">당해 실물투자 62조 (19%) · 전 부문 저축 합계 445조 원</text>
+
+  <line x1="480" y1="256" x2="844" y2="256" stroke="#ece8df" stroke-width="1"/>
+
+  <!-- 소비성향 비교 -->
+  <text x="480" y="282" class="label">100만 원 소득 증가 시 소비 지출 (한계소비성향)</text>
+
+  <text x="480" y="310" class="small">일반 평균 소득</text>
+  <rect x="610" y="295" width="160" height="22" fill="#1f514c" rx="4"/>
+  <text x="778" y="311" class="mono">29만 원</text>
+
+  <text x="480" y="346" class="small">성과급 등 일시소득</text>
+  <rect x="610" y="331" width="50" height="22" fill="#b85c38" rx="4"/>
+  <text x="668" y="347" class="mono" style="fill:#b85c38;">9만 원</text>
+
+  <rect x="480" y="368" width="364" height="42" fill="#f8f7f4" stroke="#dfd9ce" rx="6"/>
+  <text x="494" y="387" class="label" style="font-size:12px;">올해 직접 민간소비 증가 효과: 초과분의 0.9% (약 5조 원)</text>
+  <text x="494" y="403" class="small">반면 기업 현금 266조·정부 세수 177조는 내년 투자·재정 시차 유입</text>
+
+  <!-- Footer Banner: Dec Week 1 Context -->
+  <rect x="36" y="438" width="828" height="46" class="card" style="fill:#f2efe8;"/>
+  <text x="56" y="465" class="label" style="font-size:12.5px;">11월 말~12월 첫 주 시장 체크: S&amp;P500 7,297.49(+5.60%) 반등 후 12/1·3 젠슨 황 의회 청문회, Marvell·CRM 실적, 12/4 미 고용 대기</text>
+
+  <text x="36" y="504" class="cap">Source: 한국은행 BOK 이슈노트 (2026.11.29) · 주간 미 주요 일정 (2026.11.30 KST 기준) | justies.net 직접 작성</text>
+</svg>
