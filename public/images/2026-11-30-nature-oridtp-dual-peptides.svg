@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="2026년 11월 25일 Nature 게재 Tencent AI4S ORIDTP 이중표적 펩타이드 설계 전임상 결과 요약 도표">
+  <defs>
+    <style>
+      .bg { fill: #f8f7f4; }
+      .card { fill: #ffffff; stroke: #dfd9ce; stroke-width: 1.2; rx: 12; }
+      .badge { fill: #eef3f1; stroke: #c6d6d1; stroke-width: 1; rx: 6; }
+      .title { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 20px; font-weight: 700; fill: #1f2421; }
+      .subtitle { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 13px; fill: #5f635b; }
+      .sec-title { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 15px; font-weight: 700; fill: #1f514c; }
+      .label { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 13px; font-weight: 600; fill: #262b27; }
+      .small { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 11.5px; fill: #5f635b; }
+      .mono { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 12px; font-weight: 600; fill: #1f2421; }
+      .mono-white { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: #ffffff; }
+      .cap { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 11px; fill: #696d64; }
+    </style>
+  </defs>
+
+  <rect width="900" height="520" class="bg"/>
+
+  <!-- Header -->
+  <rect x="36" y="24" width="144" height="24" class="badge"/>
+  <text x="108" y="40" text-anchor="middle" class="mono" style="fill:#1f514c;font-size:11px;">NATURE (2026.11.25)</text>
+  <text x="192" y="41" class="subtitle">DOI: 10.1038/s41586-026-11338-1 · Tencent AI4S 등 공동 연구 (전임상 마우스 모델)</text>
+  <text x="36" y="74" class="title">AI 이중표적 펩타이드 플랫폼 ORIDTP — 대사·면역항암 전임상 수치</text>
+
+  <!-- Left Card: Metabolic GLP-1R / GCGR -->
+  <rect x="36" y="96" width="408" height="328" class="card"/>
+  <text x="56" y="126" class="sec-title">1. 대사질환 이중작용제 (GLP-1R + GCGR)</text>
+  <text x="56" y="146" class="small">단일표적 전이 + 실험 피드백 강화학습으로 6종이 자연 결합체 상회</text>
+
+  <text x="56" y="182" class="label">식이유도 비만 · db/db 마우스 동등 이상 대사 효능 몰 용량 비교</text>
+
+  <text x="56" y="216" class="small">대조 벤치마크 (Semaglutide / Mazdutide)</text>
+  <rect x="56" y="226" width="320" height="26" fill="#2c4257" rx="4"/>
+  <text x="216" y="243" text-anchor="middle" class="mono-white">15.0 nmol/kg</text>
+
+  <text x="56" y="280" class="small" style="fill:#1f514c;font-weight:700;">AI 설계 선도 후보 (GA-Dual.R5.S3)</text>
+  <rect x="56" y="290" width="32" height="26" fill="#1f514c" rx="4"/>
+  <text x="98" y="308" class="mono" style="fill:#1f514c;">1.5 nmol/kg (1/10 용량)</text>
+
+  <rect x="56" y="336" width="368" height="68" fill="#f8f7f4" stroke="#dfd9ce" rx="6"/>
+  <text x="72" y="358" class="label" style="font-size:12.5px;">관찰된 전임상 특징 (마우스)</text>
+  <text x="72" y="378" class="small">• 체중 감량 및 혈당 개선과 함께 구토·혐오 행동(aversion) 부재</text>
+  <text x="72" y="395" class="small">• 기존 대비 10분의 1 몰 농도에서 수용체 이중 활성화 달성</text>
+
+  <!-- Right Card: Immuno-oncology PD-1 / CTLA-4 -->
+  <rect x="460" y="96" width="404" height="328" class="card"/>
+  <text x="480" y="126" class="sec-title">2. 면역항암 제로샷 이중차단 (PD-1 + CTLA-4)</text>
+  <text x="480" y="146" class="small">구조가 다른 두 면역관문 표적을 사전 튜닝 없이 동시 차단 설계</text>
+
+  <text x="480" y="182" class="label">제로샷 설계 성공률 (15개 후보 펩타이드 시험 결과)</text>
+  <rect x="480" y="194" width="194" height="26" fill="#1f514c" rx="4"/>
+  <text x="577" y="211" text-anchor="middle" class="mono-white">이중 차단 성공 8종 (53.3%)</text>
+  <rect x="676" y="194" width="168" height="26" fill="#e4e0d6" rx="4"/>
+  <text x="760" y="211" text-anchor="middle" class="mono" style="fill:#5f635b;">미달 7종</text>
+
+  <line x1="480" y1="242" x2="844" y2="242" stroke="#ece8df" stroke-width="1"/>
+
+  <text x="480" y="268" class="label">선도 후보 IC-Dual.P3 종양 부피 변화 (인간 면역관문 노크인 마우스)</text>
+
+  <text x="480" y="298" class="small">대조군 종양 기준선</text>
+  <rect x="612" y="284" width="232" height="20" fill="#2c4257" rx="4"/>
+  <text x="728" y="298" text-anchor="middle" class="mono-white">100% (기준)</text>
+
+  <text x="480" y="334" class="small">IC-Dual.P3 투여 후</text>
+  <rect x="612" y="320" width="14" height="20" fill="#b85c38" rx="4"/>
+  <text x="634" y="335" class="mono" style="fill:#b85c38;">잔존 5.8% (-94.2% 감소)</text>
+
+  <rect x="480" y="358" width="364" height="46" fill="#f8f7f4" stroke="#dfd9ce" rx="6"/>
+  <text x="494" y="377" class="label" style="font-size:12px;">오픈소스 공개 범위: TencentAI4S GitHub</text>
+  <text x="494" y="394" class="small">인간 임상 데이터는 아직 없으며 마우스 전임상 단계임을 논문·보도 명시</text>
+
+  <!-- Footer Banner -->
+  <rect x="36" y="438" width="828" height="46" class="card" style="fill:#f2efe8;"/>
+  <text x="56" y="465" class="label" style="font-size:12.5px;">남은 과제: 혈중 반감기·단백분해 안정성, 항약물항체(ADA) 면역원성, 두 수용체 친화도 비율의 인체 재현성 검증 필요</text>
+
+  <text x="36" y="504" class="cap">Source: Nature (2026-11-25) DOI:10.1038/s41586-026-11338-1 · PubMed / TencentAI4S | justies.net 직접 작성</text>
+</svg>
