@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="INTerpath-001 3상 결과: 24개월 무재발 생존율과 원격전이 없는 생존율 비교 차트">
+  <defs>
+    <style>
+      .bg { fill: #f8f7f4; }
+      .card { fill: #ffffff; stroke: #dfd9ce; stroke-width: 1.2; }
+      .title { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 20px; font-weight: 700; fill: #1f2421; }
+      .sec { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 15px; font-weight: 700; fill: #1f514c; }
+      .label { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 13px; font-weight: 600; fill: #262b27; }
+      .small { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 11.5px; fill: #5f635b; }
+      .mono { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 12px; font-weight: 600; fill: #1f2421; }
+      .monow { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 12px; font-weight: 600; fill: #ffffff; }
+      .cap { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 11px; fill: #696d64; }
+    </style>
+  </defs>
+  <rect width="900" height="520" class="bg"/>
+  <text x="36" y="52" class="title">INTerpath-001 3상 — 개인맞춤 mRNA + 펨브롤리주맙 (절제된 고위험 흑색종)</text>
+
+  <rect x="36" y="76" width="408" height="340" rx="12" class="card"/>
+  <text x="56" y="106" class="sec">1. 24개월 무재발 생존율 (RFS)</text>
+  <text x="56" y="150" class="label">병용군</text>
+  <rect x="56" y="160" width="337" height="30" fill="#1f514c"/>
+  <text x="66" y="180" class="monow">82.2%</text>
+  <text x="56" y="226" class="label">펨브롤리주맙 단독</text>
+  <rect x="56" y="236" width="287" height="30" fill="#2c4257"/>
+  <text x="66" y="256" class="monow">70.0%</text>
+  <text x="56" y="306" class="mono" style="fill:#b85c38;">HR 0.58 (95% CI 0.45~0.75), P&lt;0.001</text>
+  <text x="56" y="330" class="small">재발 또는 사망 위험 42% 감소 · 절대 차이 12.2%p</text>
+
+  <rect x="460" y="76" width="404" height="340" rx="12" class="card"/>
+  <text x="480" y="106" class="sec">2. 24개월 원격전이 없는 생존율 (DMFS)</text>
+  <text x="480" y="150" class="label">병용군</text>
+  <rect x="480" y="160" width="362" height="30" fill="#1f514c"/>
+  <text x="490" y="180" class="monow">88.5%</text>
+  <text x="480" y="226" class="label">펨브롤리주맙 단독</text>
+  <rect x="480" y="236" width="328" height="30" fill="#2c4257"/>
+  <text x="490" y="256" class="monow">80.2%</text>
+  <text x="480" y="306" class="mono" style="fill:#b85c38;">HR 0.62 (95% CI 0.45~0.85), P=0.002</text>
+  <text x="480" y="330" class="small">주요 2차 평가변수 충족</text>
+
+  <rect x="36" y="432" width="828" height="40" rx="12" class="card" style="fill:#f2efe8;"/>
+  <text x="56" y="457" class="label" style="font-size:12.5px;">대상: 절제된 IIB~IV기 흑색종 · 개인 신생항원 mRNA(intismeran autogene, V940/mRNA-4157)</text>
+  <text x="36" y="500" class="cap">Source: NEJM 게재 보도(ESMO·ASCO Post 등) | justies.net 직접 작성</text>
+</svg>
