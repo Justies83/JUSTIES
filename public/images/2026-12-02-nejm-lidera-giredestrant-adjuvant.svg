@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="lidERA 3상 giredestrant 보조요법 36개월 침습성 무질병 생존율 비교 차트">
+  <defs>
+    <style>
+      .bg { fill: #f8f7f4; }
+      .card { fill: #ffffff; stroke: #dfd9ce; stroke-width: 1.2; }
+      .title { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 20px; font-weight: 700; fill: #1f2421; }
+      .sec { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 15px; font-weight: 700; fill: #1f514c; }
+      .label { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 13px; font-weight: 600; fill: #262b27; }
+      .small { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 11.5px; fill: #5f635b; }
+      .mono { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 12px; font-weight: 600; fill: #1f2421; }
+      .monow { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 12px; font-weight: 600; fill: #ffffff; }
+      .cap { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 11px; fill: #696d64; }
+    </style>
+  </defs>
+  <rect width="900" height="520" class="bg"/>
+  <text x="36" y="52" class="title">lidERA 3상 — 경구 SERD giredestrant 보조요법 (ER+/HER2- 조기 유방암)</text>
+
+  <rect x="36" y="76" width="408" height="340" rx="12" class="card"/>
+  <text x="56" y="106" class="sec">36개월 침습성 무질병 생존율 (iDFS)</text>
+  <text x="56" y="150" class="label">giredestrant</text>
+  <rect x="56" y="160" width="340" height="30" fill="#1f514c"/>
+  <text x="66" y="180" class="monow">92.4%</text>
+  <text x="56" y="226" class="label">표준 내분비요법 (타목시펜 또는 AI)</text>
+  <rect x="56" y="236" width="330" height="30" fill="#2c4257"/>
+  <text x="66" y="256" class="monow">89.6%</text>
+  <text x="56" y="306" class="mono" style="fill:#b85c38;">HR 0.70 (95% CI 0.57-0.87)</text>
+  <text x="56" y="330" class="small">침습성 재발 또는 사망 위험 30% 감소 · 절대 차이 2.8%p</text>
+  <text x="56" y="352" class="small">FDA 라벨 기준 p=0.0014 · 중앙 추적 32.3개월</text>
+
+  <rect x="460" y="76" width="404" height="340" rx="12" class="card"/>
+  <text x="480" y="106" class="sec">함께 보고된 결과</text>
+  <text x="480" y="150" class="label">원격 재발 위험</text>
+  <rect x="480" y="160" width="250" height="30" fill="#4f7c76"/>
+  <text x="490" y="180" class="monow">HR 0.69 (31% 감소)</text>
+  <text x="480" y="236" class="label">이상반응으로 인한 치료 중단</text>
+  <text x="480" y="260" class="small">표준요법보다 적게 보고됨</text>
+  <rect x="480" y="296" width="364" height="96" rx="6" fill="#f8f7f4" stroke="#dfd9ce"/>
+  <text x="494" y="320" class="label" style="font-size:12.5px;">승인 경과</text>
+  <text x="494" y="342" class="small">2026.11.23 FDA, 중등도-고위험 조기 유방암 단독 보조요법 승인</text>
+  <text x="494" y="362" class="small">2026.11.16 evERA 근거로 에베롤리무스 병용(진행·전이)도 승인</text>
+  <text x="494" y="382" class="small">제품명 Wilserdly</text>
+
+  <rect x="36" y="432" width="828" height="40" rx="12" class="card" style="fill:#f2efe8;"/>
+  <text x="56" y="457" class="label" style="font-size:12.5px;">보조요법의 신약으로는 20년 넘게 만에 나온 새 호르몬 치료제라고 보도됨 · NCT04961996</text>
+  <text x="36" y="500" class="cap">Source: FDA 승인 공지, NEJM 게재 보도(UPMC 등) | justies.net 직접 작성</text>
+</svg>
