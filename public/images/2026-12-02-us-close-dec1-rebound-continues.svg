@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="2026년 12월 1일 미국 3대 지수 하루 등락률과 11월 30일 비교 차트">
+  <defs>
+    <style>
+      .bg { fill: #f8f7f4; }
+      .card { fill: #ffffff; stroke: #dfd9ce; stroke-width: 1.2; }
+      .title { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 20px; font-weight: 700; fill: #1f2421; }
+      .sec { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 15px; font-weight: 700; fill: #1f514c; }
+      .label { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 13px; font-weight: 600; fill: #262b27; }
+      .small { font-family: "Pretendard Variable", "Malgun Gothic", sans-serif; font-size: 11.5px; fill: #5f635b; }
+      .mono { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 12px; font-weight: 600; fill: #1f2421; }
+      .cap { font-family: "IBM Plex Mono", Consolas, monospace; font-size: 11px; fill: #696d64; }
+    </style>
+  </defs>
+  <rect width="900" height="520" class="bg"/>
+  <text x="36" y="52" class="title">12월 1일 미국 증시 — 저가 매수로 3대 지수 동반 상승</text>
+
+  <rect x="36" y="76" width="828" height="236" rx="12" class="card"/>
+  <text x="56" y="106" class="sec">3대 지수 등락률 (진한색 12월 1일 · 연한색 11월 30일)</text>
+  <line x1="150" y1="126" x2="150" y2="296" stroke="#cfc9bd"/>
+
+  <text x="56" y="160" class="label">다우</text>
+  <rect x="150" y="140" width="44" height="22" fill="#2c4257"/>
+  <text x="204" y="156" class="mono">+0.22%</text>
+  <rect x="150" y="164" width="20" height="12" fill="#2c4257" style="opacity:0.35"/>
+  <text x="180" y="174" class="small">+0.10%</text>
+
+  <text x="56" y="222" class="label">S&amp;P500</text>
+  <rect x="150" y="202" width="162" height="22" fill="#1f514c"/>
+  <text x="322" y="218" class="mono">+0.81%</text>
+  <rect x="150" y="226" width="130" height="12" fill="#1f514c" style="opacity:0.35"/>
+  <text x="290" y="236" class="small">+0.65%</text>
+
+  <text x="56" y="284" class="label">나스닥</text>
+  <rect x="150" y="264" width="262" height="22" fill="#1f514c"/>
+  <text x="422" y="280" class="mono">+1.31%</text>
+  <rect x="150" y="288" width="290" height="8" fill="#1f514c" style="opacity:0.35"/>
+  <text x="450" y="296" class="small">+1.45%</text>
+
+  <rect x="36" y="328" width="408" height="150" rx="12" class="card"/>
+  <text x="56" y="358" class="sec">12월 1일 마감 지수</text>
+  <text x="56" y="388" class="mono">다우   50,935.33 (+111.60p)</text>
+  <text x="56" y="414" class="mono">S&amp;P500   7,404.20 (+59.47p)</text>
+  <text x="56" y="440" class="mono">나스닥   24,800.05 (+320.84p)</text>
+  <text x="56" y="464" class="small">엔비디아 약 +2.7%, 하원 비공개 면담 출석일</text>
+
+  <rect x="460" y="328" width="404" height="150" rx="12" class="card"/>
+  <text x="480" y="358" class="sec">이번 주 남은 일정</text>
+  <text x="480" y="386" class="label" style="font-size:12.5px;">12/3 젠슨 황 상원 은행위원회 공개 청문회</text>
+  <text x="480" y="410" class="label" style="font-size:12.5px;">12/4 미국 11월 고용보고서</text>
+  <text x="480" y="434" class="label" style="font-size:12.5px;">12/8-9 FOMC</text>
+  <text x="480" y="460" class="small">10년물 국채금리는 5%를 다시 넘어선 것으로 보도됨(약 5.06%)</text>
+
+  <text x="36" y="504" class="cap">Source: 연합뉴스·이데일리 등 보도(2026.12.01 현지 마감) | justies.net 직접 작성</text>
+</svg>
