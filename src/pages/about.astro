@@ -3,9 +3,25 @@ import Base from '../layouts/Base.astro';
 import SectionHead from '../components/SectionHead.astro';
 import { site } from '../data/site';
 import { CATEGORIES, KINDS } from '../data/taxonomy';
+
+const origin = (Astro.site ?? new URL(Astro.url.origin)).origin;
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  url: `${origin}/about`,
+  mainEntity: {
+    '@type': 'Person',
+    '@id': `${origin}/about#author`,
+    name: '제의',
+    alternateName: 'JUSTIES',
+    jobTitle: '생명과학 연구자',
+    description: site.description,
+    url: `${origin}/about`,
+  },
+};
 ---
 
-<Base title="소개" description={site.description}>
+<Base title="소개" description={site.description} schema={schema}>
   <div class="shell">
     <section class="section">
       <!-- Plain text: SectionHead escapes its title, so a tag here prints as
