@@ -21,8 +21,14 @@ export default defineConfig({
   trailingSlash: 'ignore',
   build: { format: 'directory' },
   integrations: [
-    // Password-gated paths must not be advertised in the sitemap.
-    sitemap({ filter: (page) => !/\/(admin|private)(\/|$)/.test(new URL(page).pathname) }),
+    // Only canonical, indexable pages belong in the sitemap. Tag/kind
+    // listings stay navigable but are noindex,follow (see Base `robots`),
+    // and cover plates are assets, not pages — advertising hundreds of
+    // thin listing URLs dilutes the 89 real posts.
+    sitemap({
+      filter: (page) =>
+        !/\/(admin|private|tags|kinds|covers)(\/|$)/.test(new URL(page).pathname),
+    }),
   ],
   markdown: {
     shikiConfig: { theme: 'github-light', wrap: true },
