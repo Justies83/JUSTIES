@@ -17,7 +17,7 @@ const { tag } = Astro.params;
 const { posts } = Astro.props as { posts: Awaited<ReturnType<typeof getPublishedPosts>> };
 ---
 
-<Base title={`#${tag}`} description={`${tag} 태그가 붙은 기록 ${posts.length}개.`}>
+<Base title={`#${tag}`} description={`${tag} 태그가 붙은 기록 ${posts.length}개.`} robots="noindex, follow">
   <div class="shell">
     <section class="section">
       <SectionHead
