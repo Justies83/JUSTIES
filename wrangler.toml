@@ -42,5 +42,14 @@ id = "de12d7f12fe146d78224f3c51b7ad062"
 pattern = "justies.net"
 custom_domain = true
 
+# www must resolve too — it previously had no DNS record at all, so any
+# www link or typed address dead-ended. This serves the same assets;
+# every page's canonical already points at the apex, so search engines
+# consolidate on justies.net. A true 301 would need a Cloudflare Redirect
+# Rule in the dashboard, which wrangler.toml cannot express.
+[[routes]]
+pattern = "www.justies.net"
+custom_domain = true
+
 # ADMIN_PASSWORD is NOT stored here.
 #   npx wrangler secret put ADMIN_PASSWORD
