@@ -7,6 +7,9 @@ import { collectTags, getPublishedPosts } from '../lib/posts';
 
 const posts = await getPublishedPosts();
 const tags = collectTags(posts).slice(0, 18);
+// Only categories that actually have posts get a chip — linking an empty
+// category (e.g. 일상) sends readers and crawlers to a 404.
+const usedCategories = CATEGORIES.filter((c) => posts.some((p) => p.data.category === c.id));
 
 // Grouped by year so the list stays scannable as it grows. The posts are
 // already newest-first, so pushing in order keeps both the years and the
@@ -32,7 +35,7 @@ const years = [...byYear.entries()];
 
       <nav class="filters" aria-label="주제로 좁히기">
         <a class="chip" href="/archive" aria-current="true">전체</a>
-        {CATEGORIES.map((c) => (
+        {usedCategories.map((c) => (
           <a class="chip" href={`/topics/${c.id}`}>{c.label}</a>
         ))}
       </nav>
