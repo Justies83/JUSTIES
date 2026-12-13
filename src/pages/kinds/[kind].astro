@@ -15,7 +15,7 @@ if (!meta) return Astro.rewrite('/404');
 const posts = (await getPublishedPosts()).filter((p) => p.data.kind === meta.id);
 ---
 
-<Base title={meta.label} description={`${meta.label} — ${meta.blurb}`}>
+<Base title={meta.label} description={`${meta.label} — ${meta.blurb}`} robots="noindex, follow">
   <div class="shell">
     <section class="section">
       <SectionHead
