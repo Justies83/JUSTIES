@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">PEAK 시험 핵심 숫자 비교</title>
+<desc id="desc">베주클라스티닙과 수니티닙 병용군 대 수니티닙 단독군의 중앙 무진행생존기간 16.5 대 9.2개월, 객관적 반응률 46 대 26퍼센트, 반응 지속기간 중앙값 15.7 대 12.0개월. 전체 생존 데이터는 아직 미성숙하다.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1628"/><stop offset=".55" stop-color="#0d1f38"/><stop offset="1" stop-color="#122a45"/></linearGradient>
+  <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".22"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity=".09"/><stop offset="1" stop-color="#ffffff" stop-opacity=".03"/></linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+  text{font-family:'Noto Sans KR','Malgun Gothic','Nanum Gothic',sans-serif}
+  .h{font-size:40px;font-weight:800;fill:#f4f8fc;letter-spacing:-.5px}
+  .sub{font-size:20px;fill:#9db4cc}
+  .eyebrow{font-size:15px;font-weight:700;fill:#2dd4bf;letter-spacing:4px}
+  .label{font-size:24px;font-weight:800;fill:#f4f8fc}
+  .desc{font-size:17px;fill:#a9bfd6}
+  .big{font-size:44px;font-weight:800}
+  .vs{font-size:22px;font-weight:700;fill:#8fa8c2}
+  .badge{font-size:16px;font-weight:800}
+  .tiny{font-size:15px;fill:#6e87a3}
+  .card{fill:url(#card);stroke:#ffffff;stroke-opacity:.14;stroke-width:1.2}
+  .track{fill:#ffffff;fill-opacity:.08}
+</style>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="1050" cy="90" r="300" fill="url(#halo)"/>
+<g fill="#7dd3fc"><circle cx="90" cy="600" r="2.4" opacity=".4"/><circle cx="640" cy="70" r="2" opacity=".35"/><circle cx="1140" cy="560" r="2.2" opacity=".3"/><circle cx="60" cy="300" r="1.8" opacity=".3"/></g>
+<text class="eyebrow" x="60" y="56">PEAK · NCT05208047 · GIST 413명</text>
+<text class="h" x="60" y="102">진행은 늦췄다, 생존은 아직 모른다</text>
+<text class="sub" x="60" y="136">베주클라스티닙+수니티닙 병용 대 수니티닙 단독 · 데이터 마감 2025-09-30</text>
+
+<!-- mPFS -->
+<g>
+  <rect class="card" x="60" y="162" width="1080" height="118" rx="22"/>
+  <rect x="60" y="162" width="7" height="118" rx="3.5" fill="#2dd4bf"/>
+  <text class="label" x="94" y="202">중앙 무진행생존기간 (mPFS)</text>
+  <text class="desc" x="94" y="232">절반이 진행 없이 버틴 시점 · HR 0.50</text>
+  <rect class="track" x="470" y="188" width="360" height="20" rx="10"/><rect x="470" y="188" width="360" height="20" rx="10" fill="url(#teal)" filter="url(#glow)"/>
+  <rect class="track" x="470" y="222" width="360" height="20" rx="10"/><rect x="470" y="222" width="201" height="20" rx="10" fill="#64748b"/>
+  <text class="big" x="856" y="222" fill="#5eead4">16.5<tspan font-size="22">개월</tspan></text>
+  <text class="vs" x="856" y="252">대 9.2개월 · 차이 7.3개월</text>
+</g>
+<!-- ORR -->
+<g>
+  <rect class="card" x="60" y="300" width="1080" height="118" rx="22"/>
+  <rect x="60" y="300" width="7" height="118" rx="3.5" fill="#fbbf24"/>
+  <text class="label" x="94" y="340">객관적 반응률 (ORR)</text>
+  <text class="desc" x="94" y="370">종양이 기준 이상 줄어든 환자 비율</text>
+  <rect class="track" x="470" y="326" width="360" height="20" rx="10"/><rect x="470" y="326" width="331" height="20" rx="10" fill="url(#amber)" filter="url(#glow)"/>
+  <rect class="track" x="470" y="360" width="360" height="20" rx="10"/><rect x="470" y="360" width="187" height="20" rx="10" fill="#64748b"/>
+  <text class="big" x="856" y="360" fill="#fda4af">46<tspan font-size="22">%</tspan></text>
+  <text class="vs" x="856" y="390">대 26% · +20%포인트</text>
+</g>
+<!-- DOR -->
+<g>
+  <rect class="card" x="60" y="438" width="1080" height="118" rx="22"/>
+  <rect x="60" y="438" width="7" height="118" rx="3.5" fill="#a78bfa"/>
+  <text class="label" x="94" y="478">반응 지속기간 중앙값 (DOR)</text>
+  <text class="desc" x="94" y="508">반응을 보인 환자만 놓고 계산</text>
+  <rect class="track" x="470" y="464" width="360" height="20" rx="10"/><rect x="470" y="464" width="360" height="20" rx="10" fill="url(#violet)" filter="url(#glow)"/>
+  <rect class="track" x="470" y="498" width="360" height="20" rx="10"/><rect x="470" y="498" width="275" height="20" rx="10" fill="#64748b"/>
+  <text class="big" x="856" y="498" fill="#c4b5fd">15.7<tspan font-size="22">개월</tspan></text>
+  <text class="vs" x="856" y="528">대 12.0개월</text>
+</g>
+
+<rect x="60" y="578" width="1080" height="52" rx="16" fill="#fbbf24" fill-opacity=".10" stroke="#fbbf24" stroke-opacity=".35"/>
+<text class="badge" x="94" y="611" fill="#fcd34d">OS(전체 생존)는 아직 미성숙 · 교차 투여로 생존 비교는 희석될 수 있다 · 간독성 박스 경고</text>
+<text class="tiny" x="60" y="660">직접 그린 도표 · FDA 승인 발표(2026-11-24)와 ASCO 2026 발표 보고 수치</text>
+</svg>
