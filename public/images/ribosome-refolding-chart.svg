@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">재접힘과 공동번역 조건의 수율 비교</title>
+<desc id="desc">MBP 올바른 재접힘 빈도는 NAC 없을 때 51퍼센트, 있을 때 90퍼센트. 베타갈락토시다아제 활성 수율은 재접힘에서 사실상 0퍼센트, 샤페론 없는 번역에서 83퍼센트</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0a1628"/><stop offset=".55" stop-color="#0d1f38"/><stop offset="1" stop-color="#122a45"/>
+  </linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#14b8a6"/>
+  </linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fcd34d"/><stop offset=".6" stop-color="#fb923c"/><stop offset="1" stop-color="#f87171"/>
+  </linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".09"/><stop offset="1" stop-color="#ffffff" stop-opacity=".03"/>
+  </linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="6" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity=".45"/>
+  </filter>
+</defs>
+<style>
+  text{font-family:'Noto Sans KR','Malgun Gothic','Nanum Gothic','NanumGothic',sans-serif}
+  .h{font-size:40px;font-weight:800;fill:#f4f8fc;letter-spacing:-.5px}
+  .sub{font-size:20px;fill:#9db4cc}
+  .eyebrow{font-size:15px;font-weight:700;fill:#2dd4bf;letter-spacing:4px}
+  .panel{font-size:24px;font-weight:800;fill:#f4f8fc}
+  .panelsub{font-size:17px;fill:#8fa8c2}
+  .big{font-size:54px;font-weight:800;fill:#f4f8fc;letter-spacing:-1px}
+  .cap{font-size:18px;font-weight:700;fill:#c7d7ea}
+  .delta{font-size:17px;font-weight:800}
+  .insight{font-size:19px;fill:#dbe7f5}
+  .tiny{font-size:15px;fill:#6e87a3}
+  .card{fill:url(#card);stroke:#ffffff;stroke-opacity:.14;stroke-width:1.2}
+  .track{fill:none;stroke:#ffffff;stroke-opacity:.10;stroke-width:22}
+  .ring{fill:none;stroke-width:22;stroke-linecap:round}
+</style>
+
+<rect width="1200" height="675" fill="url(#bg)"/>
+<g fill="#7dd3fc">
+  <circle cx="90" cy="150" r="2.4" opacity=".5"/><circle cx="1120" cy="110" r="2.2" opacity=".4"/>
+  <circle cx="600" cy="80" r="1.8" opacity=".35"/><circle cx="70" cy="610" r="2.4" opacity=".3"/>
+  <circle cx="1150" cy="600" r="2" opacity=".3"/>
+</g>
+
+<text class="eyebrow" x="60" y="56">SAME SEQUENCE, DIFFERENT PATH</text>
+<text class="h" x="60" y="102">같은 서열, 다른 합성 조건</text>
+<text class="sub" x="60" y="136">접힘 수율은 서열만으로 정해지지 않는다</text>
+
+<!-- Panel A : MBP -->
+<g filter="url(#soft)"><rect class="card" x="60" y="162" width="522" height="372" rx="26"/></g>
+<rect x="60" y="162" width="522" height="7" rx="3.5" fill="url(#teal)"/>
+<text class="panel" x="96" y="216">MBP 올바른 재접힘 빈도</text>
+<text class="panelsub" x="96" y="246">단일분자 실험 · NAC 유무</text>
+<rect x="452" y="192" width="94" height="36" rx="18" fill="#2dd4bf" fill-opacity=".14" stroke="#2dd4bf" stroke-opacity=".5"/>
+<text class="delta" x="499" y="217" text-anchor="middle" fill="#5eead4">+39%p</text>
+
+<circle class="track" cx="196" cy="372" r="78"/>
+<circle class="ring" cx="196" cy="372" r="78" stroke="#7c93ad" stroke-dasharray="250 490" transform="rotate(-90 196 372)"/>
+<text class="big" x="196" y="392" text-anchor="middle">51%</text>
+<text class="cap" x="196" y="498" text-anchor="middle">NAC 없음</text>
+
+<path d="M292 372 h52" stroke="#5eead4" stroke-width="4" stroke-linecap="round"/>
+<path d="M332 358 l16 14 -16 14" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+<circle class="track" cx="446" cy="372" r="78"/>
+<circle class="ring" cx="446" cy="372" r="78" stroke="url(#teal)" stroke-dasharray="441 490" transform="rotate(-90 446 372)" filter="url(#glow)"/>
+<text class="big" x="446" y="392" text-anchor="middle">90%</text>
+<text class="cap" x="446" y="498" text-anchor="middle">NAC 있음</text>
+
+<!-- Panel B : beta-gal -->
+<g filter="url(#soft)"><rect class="card" x="618" y="162" width="522" height="372" rx="26"/></g>
+<rect x="618" y="162" width="522" height="7" rx="3.5" fill="url(#amber)"/>
+<text class="panel" x="654" y="216">β-갈락토시다아제 활성 수율</text>
+<text class="panelsub" x="654" y="246">재접힘 대 리보솜 위 합성</text>
+<rect x="1010" y="192" width="94" height="36" rx="18" fill="#fb923c" fill-opacity=".14" stroke="#fb923c" stroke-opacity=".5"/>
+<text class="delta" x="1057" y="217" text-anchor="middle" fill="#fdba74">+83%p</text>
+
+<circle class="track" cx="754" cy="372" r="78"/>
+<circle cx="754" cy="294" r="11" fill="#7c93ad"/>
+<text class="big" x="754" y="392" text-anchor="middle">~0%</text>
+<text class="cap" x="754" y="498" text-anchor="middle">시험관 재접힘</text>
+
+<path d="M850 372 h52" stroke="#fdba74" stroke-width="4" stroke-linecap="round"/>
+<path d="M890 358 l16 14 -16 14" fill="none" stroke="#fdba74" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+<circle class="track" cx="1004" cy="372" r="78"/>
+<circle class="ring" cx="1004" cy="372" r="78" stroke="url(#amber)" stroke-dasharray="407 490" transform="rotate(-90 1004 372)" filter="url(#glow)"/>
+<text class="big" x="1004" y="392" text-anchor="middle">83%</text>
+<text class="cap" x="1004" y="498" text-anchor="middle">샤페론 없는 번역</text>
+
+<!-- insight strip -->
+<rect x="60" y="556" width="1080" height="64" rx="20" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".12"/>
+<rect x="60" y="556" width="7" height="64" rx="3.5" fill="#fbbf24"/>
+<text class="insight" x="96" y="596">핵심은 붙잡는 힘의 크기가 아니라, 어떤 중간체를 언제 격리하고 언제 놓아주는가다.</text>
+
+<text class="tiny" x="60" y="654">직접 그린 도표 · Santos et al. 2026, Roeselová et al. 2026 수치</text>
+</svg>
