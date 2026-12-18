@@ -1,13 +1,14 @@
 // Everything an editor might want to change without touching a component.
 export const site = {
-  title: '제의 / JUSTIES',
+  title: '현실파악구역',
+  homeTitle: '현실파악구역 — 과학과 경제, 숫자로 읽는 지금',
   shortTitle: 'JUSTIES',
   seal: 'JUSTIES SHALL BE DONE.',
-  tagline: '바이오 연구의 시선으로 읽는 과학과 세계 경제',
+  tagline: '과학과 경제, 숫자로 읽는 지금',
   description:
-    '생명과학 연구자의 시선으로 바이오·의학 논문과 경제·산업·국제 정세의 구조를 직접 읽고 정리하는 개인 인사이트 블로그입니다.',
+    '생명과학 연구자가 바이오·의학 논문과 임상 숫자를 원문으로 읽고, 경제·산업의 현실을 숫자로 파악합니다.',
   keywords: [
-    '제의',
+    '현실파악구역',
     'JUSTIES',
     '바이오',
     '생명과학',
