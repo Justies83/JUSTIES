@@ -34,7 +34,7 @@ const {
   robots,
   postSlug,
 } = Astro.props;
-const pageTitle = title ? `${title} — ${site.title}` : `${site.title} — 개인 아카이브`;
+const pageTitle = title ? `${title} — ${site.title}` : site.homeTitle;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
 // Posts with a cover use it; everything else falls back to the brand card.
 const ogImage = new URL(image ?? '/og.png', Astro.site ?? Astro.url).href;
@@ -75,7 +75,9 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 
     <meta property="og:site_name" content={site.title} />
     <meta property="og:type" content={type} />
-    <meta property="og:title" content={title ?? site.title} />
+    <meta property="og:title" content={title ?? site.homeTitle} />
+    <meta name="twitter:title" content={title ?? site.homeTitle} />
+    <meta name="twitter:description" content={description} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="ko_KR" />
@@ -119,10 +121,10 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
     <header class="site-header">
       <div class="bar-inner">
       <a class="brand" href="/" aria-label={`${site.title} 홈으로`}>
-        <span class="brand-mark" aria-hidden="true">제</span>
+        <span class="brand-mark" aria-hidden="true">현</span>
         <span class="brand-type">
           <em>{site.title}</em>
-          <span>BIO &amp; GLOBAL INSIGHT</span>
+          <span>SCIENCE &amp; ECONOMY</span>
         </span>
       </a>
 
