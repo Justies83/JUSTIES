@@ -102,35 +102,60 @@ const schema = {
 ---
 
 <Base schema={schema}>
-  <section class="shell hero-editorial">
-    <div class="hero-copy">
-      <p class="mono hero-eyebrow">바이오 · 경제 · 국제 정세</p>
-      <h1>{site.tagline}</h1>
-      <p class="masthead-lead">{site.description}</p>
+  <section class="shell dark-hero">
+    <div class="dark-hero-copy">
+      <p class="mono hero-eyebrow">EYES ONLY · FILE NO. 00 · {posts.length} FILES OPEN</p>
+      <h1>그들은 발표한다.<br /><i>우리는 연결선을 본다.</i></h1>
+      <p class="masthead-lead">
+        공식 서사에서 지워진 <span class="redacted" aria-label="검열된 부분">■■■■</span>를 숫자로 복원한다.
+        {site.description}
+      </p>
+      <div class="hero-questions" aria-label="현실파악구역의 세 가지 질문">
+        <span><b>01</b> 누가 이익을 보는가</span>
+        <span><b>02</b> 무엇이 빠졌는가</span>
+        <span><b>03</b> 왜 지금인가</span>
+      </div>
       <div class="masthead-actions">
-        <a class="ink-button" href="/topics/science">바이오 · 과학</a>
-        <a class="plain-link" href="/papers">논문 소개 ({paperPosts.length}편)</a>
-        <a class="plain-link" href="/topics/finance">경제 · 인사이트</a>
-        <a class="plain-link" href="/topics/world">국제 정세</a>
+        <a class="ink-button" href={`/posts/${ordered[0].id}`}>최신 파일 열기 →</a>
         <a class="plain-link" href="/archive">전체 {posts.length}편 →</a>
+        <a class="plain-link" href="/papers">논문 소개 ({paperPosts.length}편)</a>
       </div>
-      <p class="mono masthead-stats">공개 기록 {posts.length}편 · {usedCategories.length}개 주제 · EST. {site.established}</p>
     </div>
+    <a class="file-opened reveal" href={`/posts/${ordered[0].id}`}>
+      <span class="file-opened-head mono"><span>FILE OPENED · 최신 수사 파일</span><span>{formatDate(ordered[0].data.date)}</span></span>
+      <strong>{ordered[0].data.title}</strong>
+      <span class="file-opened-take">{ordered[0].data.takeaway}</span>
+      <span class="file-opened-foot mono">{categoryOf(ordered[0].data.category)?.label} · 판정은 숫자로</span>
+    </a>
+  </section>
 
-    <figure class="hero-frame reveal">
-      <div class="photo-mat">
-        <img
-          src="/images/editorial-hero.jpg"
-          alt="아침 햇살이 드는 연구자의 원목 책상 위 유리 플라스크와 노트, 만년필"
-          loading="eager"
-          decoding="async"
-        />
-      </div>
-      <figcaption class="mono hero-frame-cap">
-        <span>FIELD NOTES &amp; INSIGHTS</span>
-        <span>RESEARCH · ECONOMY · WORLD</span>
-      </figcaption>
-    </figure>
+  <section class="shell zone-section" aria-label="구역 안내">
+    <div class="zone-grid">
+      <a class="zone-card zone-science reveal" href="/topics/science">
+        <span class="mono">ZONE 01 · LAB FILES</span>
+        <strong>과학구역</strong>
+        <span>논문 숫자 뒤의 가정, 임상 발표의 빈칸</span>
+        <small>{bioPosts.length} FILES →</small>
+      </a>
+      <a class="zone-card zone-money reveal" href="/topics/finance">
+        <span class="mono">ZONE 02 · FOLLOW MONEY</span>
+        <strong>경제구역</strong>
+        <span>발표 전에 움직인 돈, 이익의 최종 수신인</span>
+        <small>{countByCategory('finance')} FILES →</small>
+      </a>
+      <a class="zone-card zone-industry reveal" href="/topics/tech">
+        <span class="mono">ZONE 03 · SUPPLY CHAIN</span>
+        <strong>산업구역</strong>
+        <span>계약서 밖 연결선, 공급망과 지배구조</span>
+        <small>{countByCategory('tech')} FILES →</small>
+      </a>
+      <a class="zone-card zone-power reveal" href="/topics/world">
+        <span class="mono">ZONE 04 · POWER WATCH</span>
+        <strong>정치·음모구역</strong>
+        <span>소문과 선동의 출처, 공식 서사의 균열</span>
+        <small>{countByCategory('world')} FILES →</small>
+      </a>
+    </div>
   </section>
 
   <div class="shell">
@@ -147,7 +172,7 @@ const schema = {
           </div>
         </div>
         <div class="pillar-copy">
-          <p class="mono pillar-kicker">SECTION 01 · BIO &amp; LIFE SCIENCE</p>
+          <p class="mono pillar-kicker">ZONE 01 · LAB FILES</p>
           <h2>바이오 · 생명과학 · 연구</h2>
           <p>
             임상시험 결과표의 원문 숫자부터 분자생물학 메커니즘, 연구실에서 직접 쓰려고 만든
@@ -197,7 +222,7 @@ const schema = {
           </div>
         </div>
         <div class="pillar-copy">
-          <p class="mono pillar-kicker pillar-kicker--insight">SECTION 02 · ECONOMY &amp; GLOBAL INSIGHT</p>
+          <p class="mono pillar-kicker pillar-kicker--insight">ZONE 02–04 · MONEY / INDUSTRY / POWER</p>
           <h2>경제 · 산업 · 국제 정세</h2>
           <p>
             단기 시황 중계가 아니라 지배구조와 세제, 반도체 공급망, 기후·통상 협정처럼
