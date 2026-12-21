@@ -1,7 +1,6 @@
 ---
 import '../styles/global.css';
 import { site } from '../data/site';
-import { CATEGORIES } from '../data/taxonomy';
 
 interface Props {
   title?: string;
@@ -60,15 +59,14 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
       <meta name="naver-site-verification" content={site.verification.naver} />
     )}
     <link rel="canonical" href={canonical} />
-    <meta name="theme-color" content="#f8f7f4" id="theme-color-meta" />
+    <meta name="theme-color" content="#050607" id="theme-color-meta" />
     <script is:inline>
       (() => {
         try {
-          const saved = localStorage.getItem('justies-theme');
-          const theme = saved === 'dark' ? 'dark' : 'light';
+          const theme = 'dark';
           document.documentElement.dataset.theme = theme;
           const meta = document.getElementById('theme-color-meta');
-          if (meta) meta.setAttribute('content', theme === 'dark' ? '#141312' : '#f8f7f4');
+          if (meta) meta.setAttribute('content', '#050607');
         } catch {}
       })();
     </script>
@@ -123,9 +121,10 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
       <a class="brand" href="/" aria-label={`${site.title} 홈으로`}>
         <span class="brand-mark" aria-hidden="true">현</span>
         <span class="brand-type">
-          <em>{site.title}</em>
-          <span>SCIENCE &amp; ECONOMY</span>
+          <em>현실파악<b>구역</b></em>
+          <span>SCIENCE / MONEY / INDUSTRY / POWER</span>
         </span>
+        <span class="warn-chip" aria-hidden="true">WARNING · 접근 주의</span>
       </a>
 
       <nav class="desktop-nav" aria-label="주요 메뉴">
@@ -134,6 +133,7 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
         ))}
       </nav>
 
+      <span class="declass-stamp" aria-hidden="true">기밀 해제<small>DECLASSIFIED</small></span>
       <div class="header-tools">
         <button
           class="icon-button theme-toggle"
@@ -158,8 +158,8 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
     <footer class="site-footer">
       <div class="bar-inner">
       <div>
-        <span class="mono">{site.shortTitle} ARCHIVE</span>
-        <p style="margin:0">{CATEGORIES.map((c) => c.en).join(' · ')}</p>
+        <span class="mono">{site.title} · {site.shortTitle}</span>
+        <p class="footer-slogan" style="margin:0">음모론은 쉽다. 현실은 숫자로 남는다. <span class="rec-dot" aria-hidden="true">● REC</span></p>
       </div>
       <div>
         <a class="plain-link" href="/rss.xml">RSS</a>
@@ -352,7 +352,7 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
       const syncThemeUI = (theme: string) => {
         if (themeIcon) themeIcon.textContent = theme === 'dark' ? '☀' : '☾';
         if (themeBtn) themeBtn.setAttribute('aria-pressed', String(theme === 'dark'));
-        if (themeMeta) themeMeta.setAttribute('content', theme === 'dark' ? '#141312' : '#f8f7f4');
+        if (themeMeta) themeMeta.setAttribute('content', '#050607');
       };
       syncThemeUI(document.documentElement.dataset.theme || 'light');
       themeBtn?.addEventListener('click', () => {
