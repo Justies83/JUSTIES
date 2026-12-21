@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="'Noto Sans KR','Malgun Gothic','Nanum Gothic','NanumGothic',sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0c10"/><stop offset=".55" stop-color="#0d0a0c"/><stop offset="1" stop-color="#180b0e"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a9822f"/><stop offset="1" stop-color="#e2c47c"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f9e6e"/><stop offset="1" stop-color="#7dd3a8"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e2a33"/><stop offset="1" stop-color="#e06a72"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<g stroke="#ffffff" stroke-opacity=".045"><path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200M150 0V675M300 0V675M450 0V675M600 0V675M750 0V675M900 0V675M1050 0V675"/></g>
+<rect x="64" y="52" width="150" height="30" fill="#b33a42"/>
+<text x="80" y="74" fill="#fff" font-size="17" font-weight="800" letter-spacing="3">FILE · FDA</text>
+<text x="64" y="132" fill="#f0eadc" font-size="44" font-weight="900">가속 승인의 세 가지 결말</text>
+<text x="64" y="170" fill="#a79f92" font-size="23">대리 지표의 약속은 검증 전까지 결론이 아니다</text>
+
+<g>
+<rect x="64" y="205" width="1072" height="92" fill="#100d08" stroke="#55451f"/>
+<rect x="64" y="205" width="6" height="92" fill="url(#gold)"/>
+<text x="92" y="242" fill="#e2c47c" font-size="19" font-weight="800" letter-spacing="2">약속 시작 · 리브레반트 패스프로</text>
+<text x="92" y="278" fill="#cfc8b8" font-size="22">2026.11 가속 승인 · OrigAMI-4 단일군 102명</text>
+<text x="1136" y="258" text-anchor="end" fill="#f0eadc" font-size="34" font-weight="900">반응률 42%</text>
+<text x="1136" y="286" text-anchor="end" fill="#a79f92" font-size="19">생존 이득 미확정</text>
+</g>
+<g>
+<rect x="64" y="317" width="1072" height="92" fill="#07120d" stroke="#24483a"/>
+<rect x="64" y="317" width="6" height="92" fill="url(#green)"/>
+<text x="92" y="354" fill="#7dd3a8" font-size="19" font-weight="800" letter-spacing="2">약속 이행 · 탈라타맙</text>
+<text x="92" y="390" fill="#c3cdc6" font-size="22">2024 가속 → 2025 정식 전환 · DeLLphi-304</text>
+<text x="1136" y="370" text-anchor="end" fill="#f0eadc" font-size="34" font-weight="900">생존 13.6 대 8.3개월</text>
+<text x="1136" y="398" text-anchor="end" fill="#a79f92" font-size="19">사망 위험비 0.60</text>
+</g>
+<g>
+<rect x="64" y="429" width="1072" height="92" fill="#160a0c" stroke="#64262e"/>
+<rect x="64" y="429" width="6" height="92" fill="url(#red)"/>
+<text x="92" y="466" fill="#e79aa0" font-size="19" font-weight="800" letter-spacing="2">약속 실패 · 복셀로터</text>
+<text x="92" y="502" fill="#d3bcbe" font-size="22">2019 가속 → 2026 승인 철회</text>
+<text x="1136" y="482" text-anchor="end" fill="#f0eadc" font-size="30" font-weight="900">위기·사망 증가</text>
+<text x="1136" y="510" text-anchor="end" fill="#a79f92" font-size="19">혈색소는 올랐지만</text>
+</g>
+
+<text x="64" y="570" fill="#cfc8b8" font-size="22">항암제 가속 승인 · 평가 완료 138건 중</text>
+<rect x="64" y="588" width="831" height="38" fill="url(#green)"/>
+<rect x="895" y="588" width="241" height="38" fill="url(#red)"/>
+<text x="84" y="614" fill="#07120d" font-size="21" font-weight="900">정식 전환 77.5%</text>
+<text x="1116" y="614" text-anchor="end" fill="#fff" font-size="21" font-weight="900">철회 22.5%</text>
+</svg>
