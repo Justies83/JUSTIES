@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>METRO RECRUIT</title>
+  <script type="module" crossorigin src="./assets/index-fK76zwFK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-wXn3xhXY.css">
+</head>
+<body>
+  <!-- Dr. Justies Studio Intro Splash -->
+  <div id="introSplash" class="intro-splash" hidden>
+    <div class="intro-vignette"></div>
+    <div id="introStage1" class="intro-stage intro-studio">
+      <div class="intro-crest">◈</div>
+      <div class="intro-brand">DR. JUSTIES</div>
+      <div class="intro-presents">PRESENTS</div>
+    </div>
+    <div id="introStage2" class="intro-stage intro-title" hidden>
+      <div class="intro-kicker">◈ SEOUL / DEAD LINE</div>
+      <div class="intro-game-title">METRO RECRUIT</div>
+      <div class="intro-sub">UNDERGROUND SURVIVAL TACTICS</div>
+    </div>
+    <div class="intro-skip-hint">Click or press any key to skip</div>
+  </div>
+
+  <div id="toast" class="toast" hidden>
+    <span id="toastIcon"></span>
+    <div>
+      <small id="toastLabel"></small>
+      <b id="toastTitle"></b>
+    </div>
+  </div>
+
+  <!-- Custom Confirm Modal (Replaces window.confirm) -->
+  <dialog id="confirmDlg" class="modal">
+    <h3 id="confirmTitle">확인</h3>
+    <p id="confirmMsg"></p>
+    <div class="row modal-actions">
+      <button id="confirmCancel">취소</button>
+      <button id="confirmOk" class="btn-primary">확인</button>
+    </div>
+  </dialog>
+
+  <!-- Settings Modal -->
+  <dialog id="settingsDlg" class="modal">
+    <div class="row">
+      <h2 id="settingsTitle">⚙ 설정</h2>
+      <button id="settingsClose">닫기 ✕</button>
+    </div>
+    <div class="settings-grid">
+      <div class="setting-row">
+        <label id="langLabel">언어 (Language)</label>
+        <div class="row">
+          <button id="langKo" class="seg-btn">한국어</button>
+          <button id="langEn" class="seg-btn">English</button>
+          <button id="langZh" class="seg-btn">中文</button>
+        </div>
+      </div>
+      <div class="setting-row">
+        <label id="displayLabel">화면 모드</label>
+        <button id="fullscreenToggle">전체 화면 전환 (F11)</button>
+      </div>
+      <div class="setting-row">
+        <label id="masterVolLabel">마스터 볼륨</label>
+        <input id="masterVol" type="range" min="0" max="100" value="85" />
+      </div>
+      <div class="setting-row">
+        <label id="bgmVolLabel">배경음악 (BGM)</label>
+        <input id="bgmVol" type="range" min="0" max="100" value="45" />
+      </div>
+      <div class="setting-row">
+        <label id="sfxVolLabel">효과음 (SFX)</label>
+        <input id="sfxVol" type="range" min="0" max="100" value="75" />
+      </div>
+      <div class="setting-row">
+        <label id="shakeLabel">화면 흔들림 (타격감)</label>
+        <input id="shakeToggle" type="checkbox" checked />
+      </div>
+      <div class="setting-row">
+        <label id="dmgNumLabel">전투 데미지 숫자 표시</label>
+        <input id="dmgNumToggle" type="checkbox" checked />
+      </div>
+      <div class="setting-row">
+        <label id="devAutoPickLabel">[개발용] 자동 선택 (2초)</label>
+        <input id="devAutoPickToggle" type="checkbox" />
+      </div>
+      <div class="setting-row">
+        <label id="saveExitLabel">저장 및 종료</label>
+        <div class="row">
+          <button id="settingsSaveLobby">💾 저장하고 로비로</button>
+          <button id="settingsSaveQuit" class="danger-btn">⏻ 저장하고 게임 종료</button>
+        </div>
+      </div>
+      <div class="setting-row">
+        <label>데이터 초기화</label>
+        <button id="settingsResetAll" class="danger-btn">🗑 완전 초기화 (업적·도감 포함)</button>
+      </div>
+    </div>
+    <p id="hotkeyGuide" class="hotkey-hint"></p>
+  </dialog>
+
+  <!-- Achievements Modal -->
+  <dialog id="achDlg" class="modal wide-modal">
+    <div class="row">
+      <div>
+        <small>STEAM ACHIEVEMENTS</small>
+        <h2 id="achTitle">업적</h2>
+      </div>
+      <button id="achClose">닫기 ✕</button>
+    </div>
+    <div id="achGrid" class="ach-grid"></div>
+  </dialog>
+
+  <!-- HQ Armory Modal -->
+  <dialog id="armoryDlg" class="modal wide-modal">
+    <div class="row">
+      <div>
+        <small>HEADQUARTERS / META UPGRADES</small>
+        <h2 id="armoryTitle">본부 군수창고</h2>
+      </div>
+      <div class="row">
+        <span id="armoryWallet"></span>
+        <button id="armoryClose">닫기 ✕</button>
+      </div>
+    </div>
+    <p id="armoryDesc"></p>
+    <div id="armoryGrid" class="ach-grid"></div>
+  </dialog>
+
+  <!-- Metro Workbench Modal -->
+  <dialog id="craftDlg" class="modal wide-modal">
+    <div class="row">
+      <div>
+        <small>METRO WORKBENCH / LOOT CRAFTING</small>
+        <h2 id="craftTitle">지하철 제작소</h2>
+      </div>
+      <div class="row">
+        <span id="craftWallet"></span>
+        <button id="craftClose">닫기 ✕</button>
+      </div>
+    </div>
+    <p id="craftDesc"></p>
+    <div id="craftGrid" class="ach-grid"></div>
+  </dialog>
+
+  <!-- After Action Report Modal -->
+  <dialog id="report" class="modal">
+    <small>METRO RECRUIT / AFTER ACTION</small>
+    <h2 id="result"></h2>
+    <div id="reportBody"></div>
+    <button id="reportClose" class="btn-primary">작전 지도로 복귀 ↵</button>
+  </dialog>
+
+  <!-- Codex Modal -->
+  <dialog id="book" class="modal wide-modal">
+    <div class="row">
+      <div>
+        <small>METRO RECRUIT / CHARACTER ARCHIVE</small>
+        <h2 id="codexTitle">유닛 도감</h2>
+      </div>
+      <button id="bookClose">닫기 ✕</button>
+    </div>
+    <div id="archive"></div>
+    <h3 id="galleryTitle">기본 유닛 · 감염체</h3>
+    <div id="gallery"></div>
+  </dialog>
+
+  <!-- Unit Inspect / Upgrade Modal -->
+  <dialog id="spec" class="modal"><div id="details"></div></dialog>
+
+  <!-- Awakening Celebration Modal -->
+  <dialog id="rise" class="modal">
+    <div id="riseCard"></div>
+    <button id="riseClose" class="btn-primary">분대로 돌아가기</button>
+  </dialog>
+
+  <!-- Hapjeong Exit 5 Opening Tutorial Prologue -->
+  <dialog id="prologueDlg" class="modal prologue-modal">
+    <div class="prologue-scene">
+      <svg viewBox="0 0 760 230" class="prologue-svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="skyRuins" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#09111f" />
+            <stop offset="65%" stop-color="#1a2438" />
+            <stop offset="100%" stop-color="#2c1622" />
+          </linearGradient>
+          <radialGradient id="sirenGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff3b5c" stop-opacity="0.7" />
+            <stop offset="100%" stop-color="#ff3b5c" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="760" height="230" fill="url(#skyRuins)" />
+        <!-- City ruins -->
+        <path d="M0,165 L45,165 L45,90 L95,90 L95,145 L135,145 L135,65 L195,65 L195,155 L245,155 L245,110 L300,110 L300,165 L760,165 L760,230 L0,230 Z" fill="#0d1726" />
+        <rect x="65" y="105" width="8" height="10" fill="#ffb84d55" />
+        <rect x="155" y="82" width="10" height="12" fill="#ff556655" />
+        <!-- Dynamic Station Exit 5 Signboard -->
+        <g transform="translate(430, 48)">
+          <rect id="prologueSignRect" x="0" y="0" width="230" height="44" rx="6" fill="#0c192b" stroke="#00A84D" stroke-width="3" />
+          <circle id="prologueLineCircle1" cx="24" cy="22" r="11" fill="#00A84D" />
+          <text id="prologueLineNum1" x="24" y="26" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">2</text>
+          <circle id="prologueLineCircle2" cx="50" cy="22" r="11" fill="#CD7C2F" />
+          <text id="prologueLineNum2" x="50" y="26" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">6</text>
+          <text id="prologueSignKo" x="148" y="20" text-anchor="middle" fill="#e9f4ff" font-size="13" font-weight="bold">합정역 5번 출구</text>
+          <text id="prologueSignEn" x="148" y="36" text-anchor="middle" fill="#89a8c9" font-size="9.5">HAPJEONG EXIT 5 · SHELTER</text>
+        </g>
+        <!-- Subway entrance stairs -->
+        <polygon points="440,165 650,165 690,230 410,230" fill="#081322" stroke="#2c4e73" stroke-width="2" />
+        <line x1="465" y1="180" x2="645" y2="180" stroke="#254261" stroke-width="3" />
+        <line x1="455" y1="196" x2="660" y2="196" stroke="#1f3852" stroke-width="3" />
+        <line x1="445" y1="212" x2="675" y2="212" stroke="#192e44" stroke-width="3" />
+        <!-- Siren glow -->
+        <circle cx="430" cy="50" r="55" fill="url(#sirenGlow)" />
+        <!-- Abandoned fallen motorcycle -->
+        <g transform="translate(190, 178) rotate(-14)">
+          <circle cx="0" cy="18" r="14" fill="none" stroke="#8aa1b8" stroke-width="4" />
+          <circle cx="54" cy="18" r="14" fill="none" stroke="#8aa1b8" stroke-width="4" />
+          <path d="M8,16 L24,2 L48,6 L52,16 Z" fill="#f5b727" stroke="#222" stroke-width="2" />
+          <rect x="-8" y="-2" width="18" height="14" rx="2" fill="#f5b727" stroke="#222" stroke-width="1.5" />
+          <path d="M62,-8 Q72,-18 82,-10" stroke="#ff6b4a" stroke-width="2" fill="none" opacity="0.7" />
+        </g>
+        <!-- Infected silhouettes chasing -->
+        <g fill="#421c2a" opacity="0.9">
+          <circle cx="72" cy="148" r="9" /><rect x="64" y="158" width="16" height="28" rx="4" />
+          <circle cx="112" cy="152" r="8" /><rect x="105" y="161" width="14" height="26" rx="4" />
+        </g>
+        <!-- Delivery Rider running toward subway -->
+        <g transform="translate(362, 136)">
+          <circle cx="14" cy="10" r="10" fill="#f5b727" stroke="#142030" stroke-width="2" />
+          <rect x="10" y="7" width="12" height="5" rx="2" fill="#38bdf8" />
+          <rect x="6" y="21" width="16" height="22" rx="4" fill="#1e293b" stroke="#f5b727" stroke-width="1.5" />
+          <rect x="-4" y="22" width="10" height="14" rx="2" fill="#f5b727" />
+          <line x1="10" y1="43" x2="4" y2="58" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" />
+          <line x1="18" y1="43" x2="26" y2="55" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" />
+        </g>
+      </svg>
+    </div>
+    <div class="prologue-box">
+      <div class="row">
+        <small id="prologueTag">PROLOGUE · 합정역 5번 출구</small>
+        <button id="prologueSkip" class="seg-btn">건너뛰기 ⏭</button>
+      </div>
+      <h3 id="prologueSpeaker">배달 라이더</h3>
+      <p id="prologueText"></p>
+      <div id="prologueGuide" class="prologue-guide"></div>
+      <div class="row modal-actions">
+        <span id="prologueStepDots">● ○ ○</span>
+        <button id="prologueNext" class="btn-primary">다음 ▶</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Random / Story Event Modal -->
+  <dialog id="eventDlg" class="modal event-modal">
+    <small id="eventTag">METRO EVENT</small>
+    <h3 id="eventTitle"></h3>
+    <p id="eventBody"></p>
+    <div id="eventChoices" class="event-choices"></div>
+  </dialog>
+
+  <!-- Manual Modal -->
+  <dialog id="manual" class="modal">
+    <div class="row">
+      <h2 id="manualTitle">작전 안내</h2>
+      <button id="manualClose">닫기 ✕</button>
+    </div>
+    <p id="manualIntro">흰 테두리 역을 선택하고 출발하세요. 슬롯에서 원하는 줄을 눌러 양 끝 보급품을 확보합니다.</p>
+    <h3>합성 → 각성 → 초월</h3>
+    <p id="manualMerge">같은 병과·같은 별 수의 두 병사를 겹치면 특기 선택창이 바로 열립니다. 4성 이상의 서로 다른 병과를 겹치면 2차 각성(이종 융합)이 발동합니다.</p>
+    <div id="tree"></div>
+    <h3>8구역 확보 & 단축키</h3>
+    <p id="manualCombat">전투 중 [1] 방벽, [2] 과부하, [3] 응급 처치를 사용할 수 있습니다. [P] 또는 [Space]로 일시정지, [Tab]으로 배속 전환이 가능합니다. 중앙 홀(4구역)과 관제실(8구역) 보스의 충격파 예고 시 방벽을 켜세요.</p>
+  </dialog>
+
+  <!-- Lobby Dialog -->
+  <dialog id="lobby">
+    <canvas id="sky" width="1400" height="800"></canvas>
+    <div id="intro">
+      <small id="lobbyTag">◈ SEOUL / DEAD LINE</small>
+      <h1>METRO<br><em>RECRUIT</em></h1>
+      <div id="campaign"></div>
+      <div class="lobby-start-row">
+        <button id="enter">작전 시작 ▶</button>
+        <button id="enterNew">새로 시작</button>
+      </div>
+      <div class="row lobby-actions">
+        <button id="lobbyArmory">🏛 군수창고</button>
+        <button id="lobbyCraft">🔧 제작소</button>
+        <button id="lobbyCodex">✦ 각성 도감</button>
+        <button id="lobbyAch">🏆 업적</button>
+        <button id="lobbyManual">작전 안내</button>
+        <button id="lobbySettings">⚙ 설정</button>
+        <button id="lobbyResetAll" class="danger-btn">🗑 완전 초기화</button>
+        <button id="lobbyQuit" hidden>종료</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Main Workspace -->
+  <main>
+    <header>
+      <div class="row">
+        <button id="home">◈ 홈</button>
+        <div>
+          <small id="headerTag">SEOUL DIVISION / STEAM EDITION</small>
+          <h1>METRO RECRUIT</h1>
+        </div>
+      </div>
+      <div class="row header-right">
+        <button id="showArmory">🏛 군수창고</button>
+        <button id="showCraft">🔧 제작소</button>
+        <button id="showUnits">✦ 각성 도감</button>
+        <button id="showAch">🏆 업적</button>
+        <button id="showSettings">⚙ 설정</button>
+        <nav id="stats"></nav>
+      </div>
+    </header>
+
+    <div id="rankBar" class="rank-bar">
+      <div id="rank"></div>
+      <div id="chapterBar" class="chapter-bar">
+        <button id="btnChSouth" class="seg-btn">1·한강 남부</button>
+        <button id="btnChNorth" class="seg-btn">2·강북 도심</button>
+        <button id="btnChWest" class="seg-btn">3·인천·경기</button>
+        <button id="btnChGangwon" class="seg-btn">4·강원도</button>
+        <label id="ascLabel" for="ascSelect">Ascension</label>
+        <select id="ascSelect">
+          <option value="0">0 (표준)</option>
+          <option value="1">1 (+18%)</option>
+          <option value="2">2 (+36%)</option>
+          <option value="3">3 (+54%)</option>
+          <option value="4">4 (+72%)</option>
+          <option value="5">5 (+90%)</option>
+          <option value="6">6 (+108%)</option>
+          <option value="7">7 (+126%)</option>
+          <option value="8">8 (+144%)</option>
+          <option value="9">9 (+162%)</option>
+          <option value="10">10 (+180%)</option>
+        </select>
+      </div>
+    </div>
+
+    <article>
+      <section class="left-panel">
+        <div class="row">
+          <h2 id="mapTitle">한강 남부 전선</h2>
+          <small id="mapSub">SEOUL / 수도권 탈환 작전</small>
+        </div>
+        <p id="mapGuide">사당에서 출발해 모든 역을 탈환하세요. 흰 테두리 역으로 출격할 수 있습니다.</p>
+
+        <div id="battle">
+          <div id="ops">
+            <div class="row">
+              <strong id="clock"></strong>
+              <small id="build"></small>
+              <div class="row">
+                <button id="rate">×1</button>
+                <button id="pause">일시 정지</button>
+                <button id="muteCombat">♫</button>
+              </div>
+            </div>
+            <div id="route"></div>
+            <div id="commands">
+              <small id="cmdCooldowns"></small>
+              <div class="row">
+                <progress id="blue"></progress>
+                <b id="signal"></b>
+                <progress id="pink"></progress>
+              </div>
+              <progress title="지원 기술 준비율" id="energy" max="1"></progress>
+              <div class="picks">
+                <button data-order="0">[1] 방벽 · 4초 방어</button>
+                <button data-order="1">[2] 과부하 · 5초 속사</button>
+                <button data-order="2">[3] 응급 처치 · 24% 회복</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="trip"></div>
+          <div class="row"><b id="live"></b><strong id="count"></strong></div>
+
+          <div id="arena">
+            <canvas id="car" width="1680" height="632"></canvas>
+            <div id="combatHud">
+              <div id="squadPill">
+                <img id="heroPortrait" class="crest-img" src="./assets/art/cutin_2.png" alt="" />
+                <div class="hud-bars">
+                  <div id="health"><div></div><span id="hpText">HP</span></div>
+                  <div id="xpBar"><div></div><span id="xpText">LV.1</span></div>
+                  <span id="where"></span>
+                </div>
+                <strong id="members"></strong>
+              </div>
+              <div id="comboBadge" hidden><b id="comboNum">0</b><span>콤보</span></div>
+              <div id="stopwatch">◷ 00:00</div>
+              <div id="toolbar">
+                <button id="manualToggle" class="auto-mode" title="직접 조작 / 자동 전환 [F]">🤖 자동전투</button>
+                <button id="volume" aria-label="소리">♫</button>
+                <button id="pace" aria-label="속도">×1</button>
+                <button id="holdFight" aria-label="일시 정지">Ⅱ</button>
+              </div>
+              <div id="skillRail"></div>
+              <div id="perkBar"></div>
+              <div id="hint" hidden></div>
+              <div id="notice"></div>
+              <div id="bossBarWrap" hidden>
+                <div class="row"><b id="bossName">BOSS</b><span id="bossHpText"></span></div>
+                <div id="bossBarBg"><div id="bossBarFill"></div></div>
+              </div>
+              <div id="controlsHint">기본 자동전투 · 마우스 클릭: 집중 사격 (+20%) · WASD/방향키 또는 [F]: 직접조작 전환</div>
+              <div id="cutinOverlay" hidden>
+                <div class="cutin-slash">
+                  <img id="cutinImg" src="" alt="" />
+                  <div class="cutin-text">
+                    <small id="cutinSub"></small>
+                    <b id="cutinTitle"></b>
+                  </div>
+                </div>
+              </div>
+              <div id="pauseMenu" class="pause-menu" hidden>
+                <h3 id="pauseTitle">일시 정지</h3>
+                <button id="resumeFight" class="btn-primary">▶ 계속하기</button>
+                <button id="pauseSaveLobby">💾 저장하고 로비로</button>
+                <button id="pauseSaveQuit" class="danger-btn">⏻ 저장하고 게임 종료</button>
+              </div>
+            </div>
+            <div id="decision" hidden role="dialog" aria-label="구역 강화 선택"></div>
+          </div>
+        </div>
+
+        <svg id="map" viewBox="0 0 820 540"></svg>
+        <div class="row map-legend">
+          <small><b id="legAlly">● 아군</b>　 <strong id="legTarget">◎ 목표</strong>　 <span id="legEnemy">🔴 적군</span></small>
+          <small id="legLevel">숫자 = 권장 부대 레벨</small>
+        </div>
+        <hr />
+        <div class="row">
+          <b id="bonusTitle">환승 지원</b>
+          <small id="bonusSub">해당 역 점령 시 자동 적용</small>
+        </div>
+        <p id="bonus"></p>
+      </section>
+
+      <section class="right-panel">
+        <small id="phase"></small>
+        <h2 id="dest"></h2>
+        <p id="status"></p>
+        <div id="track"><div id="bar"></div></div>
+        <div class="row"><b id="army"></b><strong id="enemy"></strong></div>
+        <hr />
+        <div class="roster-wrap">
+          <div id="rosterHintUp" class="scroll-hint-up" hidden>▲</div>
+          <div id="roster"></div>
+          <div id="rosterHintDown" class="scroll-hint-down" hidden>▼</div>
+        </div>
+        <div id="reels">
+          <div class="row">
+            <label id="slotLabel">보급 슬롯</label>
+            <small id="turn"></small>
+          </div>
+          <div id="machine">
+            <div id="crown">★  METRO RECRUIT  ★</div>
+            <div id="display">5 × 5  •  LUCKY EXPRESS</div>
+            <div id="grid"></div>
+            <div id="prize">◆ 출발하면 릴이 돌아갑니다 ◆</div>
+          </div>
+          <div id="kit"></div>
+          <p id="slotHelp"></p>
+        </div>
+        <hr />
+        <div class="row">
+          <button id="sound">♫ ON</button>
+          <button id="up">강화</button>
+          <button id="speed">속도</button>
+        </div>
+        <div id="options" class="row"></div>
+        <button id="go">출발 • SPIN ▶</button>
+      </section>
+    </article>
+
+    <footer>
+      <div class="row">
+        <b id="logTitle">작전 일지</b>
+      </div>
+      <div id="feed"></div>
+    </footer>
+  </main>
+
+</body>
+</html>

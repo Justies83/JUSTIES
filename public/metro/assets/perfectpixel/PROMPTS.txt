@@ -1,0 +1,16 @@
+# PerfectPixel Studio Export Guide for METRO RECRUIT
+
+PerfectPixel Studio에서 아래 5개 직군을 생성하고 **Export**한 뒤,
+각각의 `sprite-sheet.png` 와 `manifest.json` 파일을 아래 폴더에 넣으면 게임에 자동 적용됩니다.
+(필요한 모션 프리셋: `idle`, `walk`, `attack`)
+
+1. `survivor_0/` — **청원경찰 (Security Guard)**
+   - Prompt: `Korean Seoul Metro security guard in dark navy uniform, peaked cap with gold badge, black tactical vest, holding a compact carbine rifle, side view facing right, crisp 32-bit pixel art`
+2. `survivor_1/` — **역무원 (Station Attendant)**
+   - Prompt: `Korean Seoul Metro station attendant in navy uniform with mint teal stripe, station cap, holding a transparent polycarbonate riot shield and baton, side view facing right, crisp 32-bit pixel art`
+3. `survivor_2/` — **배달 라이더 (Delivery Rider)**
+   - Prompt: `Korean Seoul delivery rider in dark motorcycle jacket, bright yellow full-face helmet with dark visor, yellow insulated delivery box backpack, holding compact SMG, side view facing right, crisp 32-bit pixel art`
+4. `survivor_3/` — **119 소방대원 (119 Firefighter)**
+   - Prompt: `Korean 119 rescue firefighter in orange and navy turnout gear with neon-yellow reflective stripes, red helmet with visor, oxygen tank on back, wielding steel fire axe, side view facing right, crisp 32-bit pixel art`
+5. `survivor_4/` — **시설 정비공 (Metro Engineer)**
+   - Prompt: `Korean subway maintenance engineer in yellow safety hard hat, dark coveralls with orange reflective vest, pressurized gas tank on back, holding heavy gas launcher, side view facing right, crisp 32-bit pixel art`
